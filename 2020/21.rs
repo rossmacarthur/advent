@@ -41,10 +41,7 @@ fn possible<'a>(foods: &[Food<'a>]) -> HashMap<&'a str, HashSet<&'a str>> {
 
 fn part1(foods: Vec<Food<'_>>) -> usize {
     // First calculate all the ingredients that contain at least one allergen.
-    let have_allergen: HashSet<_> = possible(&foods)
-        .into_iter()
-        .flat_map(|(_, ingredients)| ingredients)
-        .collect();
+    let have_allergen: HashSet<_> = possible(&foods).into_values().flatten().collect();
 
     // Now take all the ingredients and filter out the ones we just calculated.
     foods

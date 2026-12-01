@@ -2,7 +2,7 @@
 members = ["crates/*"]
 
 [workspace.lints.rust]
-elided-lifetimes-in-paths = "warn"
+elided_lifetimes_in_paths = "warn"
 
 [workspace.lints.clippy]
 many_single_char_names = "allow"

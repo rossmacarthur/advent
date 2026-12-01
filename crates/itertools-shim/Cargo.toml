@@ -6,3 +6,6 @@ publish = false
 
 [dependencies]
 itertools = { workspace = true }
+
+[lints]
+workspace = true
