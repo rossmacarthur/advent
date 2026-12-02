@@ -171,9 +171,7 @@ fn check_input(year: u32, day: u32) -> Result<()> {
         .in_tz("UTC")?
         .timestamp();
     if now < puzzle {
-        let avail = (puzzle - now)
-            .round(jiff::SpanRound::new().smallest(jiff::Unit::Second))?
-            .to_duration(jiff::SpanRelativeTo::days_are_24_hours())?;
+        let avail = (puzzle - now).round(jiff::Unit::Second)?;
         warning(
             "Unavailable",
             format!("puzzle {year:04}/{day:02} input, wait {avail:#}"),
