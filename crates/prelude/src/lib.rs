@@ -7,10 +7,10 @@ pub use std::mem;
 pub use ahash::{HashMap, HashMapExt as _, HashSet, HashSetExt as _};
 pub use either::Either;
 pub use itermore::{
-    IterArrayChunks as _, IterArrayCombinations as _, IterArrayWindows as _,
-    IterCartesianProduct as _, IterCircularArrayWindows as _, IterCollectArray as _,
-    IterCombinations as _, IterCombinationsWithReps as _, IterMinMax as _, IterNextChunk as _,
-    IterSorted as _, cartesian_product,
+    IterArrayChunks as _, IterArrayCombinations as _, IterArrayCombinationsWithReps as _,
+    IterArrayWindows as _, IterCartesianProduct as _, IterCircularArrayWindows as _,
+    IterCollectArray as _, IterCombinations as _, IterCombinationsWithReps as _, IterMinMax as _,
+    IterNextChunk as _, IterSorted as _, cartesian_product,
 };
 pub use itertools_shim::ItertoolsShim;
 pub use regex_macro::regex;
